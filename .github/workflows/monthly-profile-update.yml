@@ -1,4 +1,4 @@
-name: Update monthly profile activity
+name: Monthly Profile Update
 
 on:
   schedule:
