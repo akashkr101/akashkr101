@@ -35,8 +35,7 @@ I work across CI/CD, containerization, Kubernetes, infrastructure automation, an
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akashkr101&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Akash's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashkr101&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akashkr101&theme=github_dark" alt="Akash's GitHub activity summary" />
 </p>
 
 ## 🤝 Connect
