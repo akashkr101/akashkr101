@@ -20,6 +20,7 @@ I work across CI/CD, containerization, Kubernetes, infrastructure automation, an
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
 </p>
 
@@ -39,7 +40,6 @@ _Public repositories pushed in **November 2026** (up to five most recently updat
 
 | Repository | Main language | Last push (UTC) |
 | --- | --- | --- |
-| [test](https://github.com/akashkr101/test) | Not specified | 2026-11-23 |
 | [akash-links](https://github.com/akashkr101/akash-links) | JavaScript | 2026-11-18 |
 <!-- monthly-projects:end -->
 

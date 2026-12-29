@@ -12,6 +12,8 @@ if (!owner || !profileRepository) {
   throw new Error(`Invalid GITHUB_REPOSITORY value: ${repository}`);
 }
 
+const excludedRepositories = new Set(["test"]);
+
 const now = new Date();
 const currentMonthStart = new Date(
   Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1),
@@ -50,6 +52,7 @@ const recentRepositories = repositories
       !repo.private &&
       !repo.fork &&
       !repo.archived &&
+      !excludedRepositories.has(repo.name) &&
       repo.full_name.toLowerCase() !== repository.toLowerCase() &&
       pushedAt >= previousMonthStart &&
       pushedAt < currentMonthStart
