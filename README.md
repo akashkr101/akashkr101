@@ -32,6 +32,17 @@ I work across CI/CD, containerization, Kubernetes, infrastructure automation, an
 | [Portfolio V2](https://github.com/akashkr101/portfolio-v2) | Angular portfolio deployed with Docker and automated CI/CD configurations |
 | [GitHub Actions Demo](https://github.com/akashkr101/demogithubactions) | Example repository for GitHub Actions and automated web deployment |
 
+## 🗓️ Monthly Project Activity
+
+<!-- monthly-projects:start -->
+_Public repositories pushed in **November 2026** (up to five most recently updated):_
+
+| Repository | Main language | Last push (UTC) |
+| --- | --- | --- |
+| [test](https://github.com/akashkr101/test) | Not specified | 2026-11-23 |
+| [akash-links](https://github.com/akashkr101/akash-links) | JavaScript | 2026-11-18 |
+<!-- monthly-projects:end -->
+
 ## 📊 GitHub Activity
 
 <p align="center">
