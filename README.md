@@ -36,11 +36,13 @@ I work across CI/CD, containerization, Kubernetes, infrastructure automation, an
 ## 🗓️ Monthly Project Activity
 
 <!-- monthly-projects:start -->
-_Public repositories pushed in **November 2026** (up to five most recently updated):_
+_Public repositories pushed in **December 2026** (up to five most recently updated):_
 
 | Repository | Main language | Last push (UTC) |
 | --- | --- | --- |
-| [akash-links](https://github.com/akashkr101/akash-links) | JavaScript | 2026-11-18 |
+| [releasedesk](https://github.com/akashkr101/releasedesk) | JavaScript | 2026-12-29 |
+| [makhanax](https://github.com/akashkr101/makhanax) | TypeScript | 2026-12-29 |
+| [portfolio-v2](https://github.com/akashkr101/portfolio-v2) | TypeScript | 2026-12-29 |
 <!-- monthly-projects:end -->
 
 ## 📊 GitHub Activity
